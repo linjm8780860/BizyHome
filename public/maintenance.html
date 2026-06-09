@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="zh-CN" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#743aed" />
+    <link rel="icon" href="/favicon.ico" />
+    <title>【重要通知】BizyAir 停服维护 · BizyAir</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html, body { 
+        height: 100%; 
+        overflow-x: hidden;
+      }
+      body {
+        background: #000000;
+        color: #f1f5f9;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji", "PingFang SC", "Microsoft YaHei", sans-serif;
+        display: grid;
+        place-items: center;
+        padding: 20px;
+      }
+      .card {
+        width: min(960px, 92vw);
+        background: rgba(255, 255, 255, 0.03);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(100, 116, 139, 0.2);
+        border-radius: 16px;
+        padding: 48px 40px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        text-align: center;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        margin-bottom: 16px;
+        user-select: none;
+      }
+      .logo {
+        width: 48px;
+        height: 40px;
+        display: inline-grid;
+        place-items: center;
+        border-radius: 10px;
+        background: linear-gradient(135deg, #743aed, #3961ff);
+        color: white;
+        font-weight: 800;
+        font-size: 18px;
+        letter-spacing: -0.02em;
+      }
+      h1 {
+        margin: 0;
+        font-size: 28px;
+        font-weight: 700;
+        color: #f1f5f9;
+        letter-spacing: 0.3px;
+      }
+      p {
+        margin: 16px 0 0;
+        color: #cbd5e1;
+        font-size: 16px;
+        line-height: 1.6;
+      }
+      .content {
+        text-align: left;
+        margin-top: 24px;
+        color: #cbd5e1;
+        font-size: 16px;
+        line-height: 1.8;
+      }
+      .content p {
+        margin: 12px 0;
+      }
+      .content .greeting {
+        margin-top: 20px;
+        margin-bottom: 16px;
+      }
+      .content .time-info {
+        background: rgba(116, 58, 237, 0.1);
+        border-left: 3px solid #743aed;
+        padding: 12px 16px;
+        margin: 16px 0;
+        border-radius: 4px;
+        font-weight: 500;
+      }
+      .content .section-title {
+        margin-top: 24px;
+        margin-bottom: 12px;
+        color: #f1f5f9;
+        font-weight: 600;
+      }
+      .content ul {
+        list-style: none;
+        padding: 0;
+        margin: 12px 0;
+      }
+      .content li {
+        margin: 10px 0;
+        padding-left: 0;
+        display: flex;
+        align-items: flex-start;
+        gap: 8px;
+      }
+      .content .notice {
+        margin-top: 20px;
+        padding: 16px;
+        background: rgba(116, 58, 237, 0.08);
+        border-radius: 8px;
+        border: 1px solid rgba(116, 58, 237, 0.2);
+      }
+      .content .signature {
+        margin-top: 32px;
+        text-align: right;
+        color: #94a3b8;
+        font-size: 14px;
+      }
+      .content strong {
+        color: #bd9cf6;
+        font-weight: 600;
+      }
+      .row {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        margin-top: 24px;
+        flex-wrap: wrap;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: rgba(116, 58, 237, 0.15);
+        border: 1px solid rgba(116, 58, 237, 0.3);
+        color: #bd9cf6;
+        font-weight: 600;
+        font-size: 13px;
+      }
+      .spinner {
+        width: 14px;
+        height: 14px;
+        border: 2px solid rgba(189, 156, 246, 0.3);
+        border-top-color: #bd9cf6;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+      }
+      @keyframes spin {
+        to { transform: rotate(360deg); }
+      }
+      .progress {
+        position: relative;
+        height: 6px;
+        border-radius: 999px;
+        overflow: hidden;
+        background: rgba(100, 116, 139, 0.2);
+        margin-top: 24px;
+      }
+      .bar {
+        position: absolute;
+        inset: 0 100% 0 0;
+        background: linear-gradient(90deg, #743aed, #3961ff);
+        animation: load 3s ease-in-out infinite;
+      }
+      @keyframes load {
+        0% { inset: 0 100% 0 0; }
+        50% { inset: 0 0 0 0; }
+        100% { inset: 0 100% 0 0; }
+      }
+      .actions {
+        margin-top: 24px;
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      .btn {
+        appearance: none;
+        border: none;
+        cursor: pointer;
+        padding: 12px 24px;
+        border-radius: 120px;
+        font-weight: 600;
+        font-size: 16px;
+        transition: transform 0.1s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+        white-space: nowrap;
+      }
+      .btn.primary {
+        background: linear-gradient(to right, #743aed, #3961ff);
+        color: #ffffff;
+        box-shadow: 0 4px 14px rgba(116, 58, 237, 0.4);
+      }
+      .btn.primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(116, 58, 237, 0.5);
+        opacity: 0.95;
+      }
+      .btn.primary:active {
+        transform: translateY(0);
+      }
+      .btn.secondary {
+        background: transparent;
+        color: #cbd5e1;
+        border: 1px solid rgba(100, 116, 139, 0.4);
+      }
+      .btn.secondary:hover {
+        background: rgba(255, 255, 255, 0.05);
+        border-color: rgba(100, 116, 139, 0.6);
+      }
+      .foot {
+        margin-top: 32px;
+        font-size: 13px;
+        color: #64748b;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .sep {
+        opacity: 0.4;
+      }
+      @media (max-width: 640px) {
+        .card {
+          padding: 36px 24px;
+        }
+        h1 {
+          font-size: 22px;
+          line-height: 1.4;
+        }
+        .content {
+          font-size: 15px;
+        }
+        .content .time-info {
+          padding: 10px 12px;
+          font-size: 14px;
+        }
+        .btn {
+          padding: 10px 20px;
+          font-size: 15px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card" role="main" aria-labelledby="title">
+      <div class="brand">
+        <h1 id="title">BizyAir 明日夜间停服维护 3 小时</h1>
+      </div>
+      
+      <div class="content">
+        <p class="greeting">各位 BizyAir 小伙伴：</p>
+        <p>为了给大家带来更丝滑的体验，我们将于</p>
+        <div class="time-info">
+          🕒 <strong>2025 年 10 月 30 日（周四）23:00 ～ 10 月 31 日（周五）02:00</strong>
+        </div>
+        <p>进行全站停机维护。</p>
+        
+        <div class="section-title">维护期间：</div>
+        <ul>
+          <li><span>1️⃣</span> 官网 bizyair.cn 无法打开</li>
+          <li><span>2️⃣</span> ComfyUI 插件无法连接</li>
+          <li><span>3️⃣</span> 所有 API 接口暂停服务</li>
+        </ul>
+        
+        <div class="notice">
+          <p>请大家提前保存好正在编辑的工作流、避开该时段调用接口；已排队的任务在维护结束后无法自动恢复。</p>
+        </div>
+        
+        <p style="margin-top: 24px;">感谢大家的理解与配合！</p>
+        
+        <div class="signature">
+          <p>BizyAir 团队</p>
+          <p>2025 年 10 月 30 日</p>
+        </div>
+      </div>
+
+      <div class="row" aria-live="polite" style="margin-top: 32px;">
+        <span class="badge"><span class="spinner" aria-hidden="true"></span>维护进行中</span>
+        <!-- <span class="badge" id="retryBadge">将于 <strong id="countdown">30</strong>s 后自动刷新</span> -->
+      </div>
+
+      <div class="progress" aria-hidden="true"><div class="bar"></div></div>
+
+      <!-- <div class="actions">
+        <button class="btn primary" id="refreshBtn" type="button">立即刷新</button>
+        <button class="btn secondary" id="disableAuto" type="button">暂停自动刷新</button>
+      </div> -->
+    </main>
+
+    <script>
+      (function () {
+        const refreshBtn = document.getElementById('refreshBtn');
+        const disableBtn = document.getElementById('disableAuto');
+        const countdownEl = document.getElementById('countdown');
+        const retryBadge = document.getElementById('retryBadge');
+
+        // 如果相关元素不存在（被注释掉了），则不执行任何功能
+        if (!refreshBtn && !disableBtn && !countdownEl && !retryBadge) {
+          return;
+        }
+
+        const AUTO_RELOAD_SECONDS_DEFAULT = 30;
+        const storageKey = 'maintenance:autoReloadEnabled';
+        const enabled = localStorage.getItem(storageKey);
+        let autoReloadEnabled = enabled === null ? true : enabled === 'true';
+        let remaining = AUTO_RELOAD_SECONDS_DEFAULT;
+        let timerId = null;
+
+        function setAutoReload(enabled) {
+          autoReloadEnabled = enabled;
+          localStorage.setItem(storageKey, String(enabled));
+          if (disableBtn) {
+            disableBtn.textContent = enabled ? '暂停自动刷新' : '恢复自动刷新';
+          }
+          if (retryBadge) {
+            retryBadge.style.display = enabled ? '' : 'none';
+          }
+          if (enabled) startTimer(); else stopTimer();
+        }
+
+        function startTimer() {
+          stopTimer();
+          remaining = AUTO_RELOAD_SECONDS_DEFAULT;
+          updateCountdown();
+          timerId = setInterval(() => {
+            remaining -= 1;
+            updateCountdown();
+            if (remaining <= 0) {
+              stopTimer();
+              hardReload();
+            }
+          }, 1000);
+        }
+
+        function stopTimer() { if (timerId) { clearInterval(timerId); timerId = null; } }
+        function updateCountdown() { if (countdownEl) countdownEl.textContent = String(Math.max(remaining, 0)); }
+        function hardReload() { globalThis.location.reload(); }
+
+        // 只在元素存在时绑定事件和初始化
+        if (refreshBtn) {
+          refreshBtn.addEventListener('click', hardReload);
+        }
+        if (disableBtn) {
+          disableBtn.addEventListener('click', () => setAutoReload(!autoReloadEnabled));
+        }
+
+        // 只在有倒计时相关元素时才初始化自动刷新
+        if (countdownEl || retryBadge) {
+          setAutoReload(autoReloadEnabled);
+        }
+      })();
+    </script>
+  </body>
+  </html>
+
+

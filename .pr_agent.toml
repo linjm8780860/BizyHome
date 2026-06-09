@@ -1,0 +1,137 @@
+# BizyHome AI Code Review 配置
+# Qodo PR-Agent 配置文件
+
+[config]
+# 语言设置
+language = "zh-CN"
+response_language = "zh-CN"
+
+# AI 模型配置
+model = "openai/qwen-plus"
+
+# 🔧 修复: 设置 qwen-plus 的 max_tokens (解决 "Model not defined in MAX_TOKENS" 错误)
+# 注意: qwen-plus 实际支持最大 128k tokens,这里使用 32k 以避免超时
+custom_model_max_tokens = 32000
+
+# 🔧 修复: 设置 max_model_tokens 确保不超限
+max_model_tokens = 32000
+
+# 🔧 禁用模型回退 (避免尝试不存在的模型如 o4-mini)
+fallback_models = ["openai/qwen-plus"]
+
+# 🔧 增加 AI 超时时间 (3 分钟)
+ai_timeout = 180
+
+[pr_reviewer]
+# 自动审查配置
+auto_review = true
+num_code_suggestions = 3
+inline_comments = true
+
+# 审查重点 - BizyHome 定制版
+extra_instructions = """
+BizyHome 项目代码审查重点:
+
+【P0 - 必须修复】
+1. 安全漏洞:
+   - XSS: 未转义的用户输入、dangerouslySetInnerHTML
+   - 权限绕过: API 路由缺少认证检查
+   - 敏感信息: 硬编码的 API key/token
+   - CSRF: 状态修改接口缺少 CSRF token
+
+2. 认证模块 (src/app/api/special/x/v1/auth/**, src/store/authStore.ts):
+   - Token 存储安全性（避免 localStorage 存储敏感 token）
+   - Token 过期处理
+   - 权限校验逻辑
+
+3. API 路由 (src/app/api/**):
+   - 请求参数验证（使用 Zod schema）
+   - 错误处理和错误边界
+   - 代理转发的 header 泄露
+
+【P1 - 强烈建议】
+4. React 组件 (src/components/**):
+   - useEffect 依赖数组缺失/错误
+   - 未清理的定时器/事件监听器（内存泄漏）
+   - 大组件拆分（>300 行）
+   - 缺少 key 的列表渲染
+
+5. 状态管理 (src/store/**):
+   - Zustand store 滥用（是否该用 React 状态）
+   - 状态更新的不可变性
+   - 避免直接修改对象（使用 immer 或展开运算符）
+
+6. 性能优化:
+   - 缺少 useMemo/useCallback 的昂贵计算
+   - 未优化的大列表（考虑虚拟滚动）
+   - 图片未使用 Next.js Image 组件
+   - 未使用动态导入（dynamic import）的大组件
+
+【P2 - 代码优化】
+7. 代码质量:
+   - TypeScript any 滥用
+   - 重复代码（提取公共函数/组件）
+   - 命名不清晰（变量/函数/组件）
+   - 复杂逻辑缺少注释
+
+8. Next.js 最佳实践:
+   - 服务端组件 vs 客户端组件（'use client' 使用合理性）
+   - API 路由返回格式统一
+   - 中间件性能（src/middleware.ts 避免耗时操作）
+   - 环境变量使用（process.env.* 检查）
+
+9. 第三方集成:
+   - WebSocket 连接未处理断线重连
+   - OSS 上传缺少文件类型/大小校验
+   - 外部 API 调用缺少超时设置
+
+【输出格式】
+- 语言: 中文
+- 格式: [优先级][类别] 文件路径:行号 - 问题描述
+- 必须包含: 具体修复建议或代码示例
+"""
+
+# 审查深度配置 - 降低复杂度
+require_focused_review = false
+require_score_review = false
+require_tests_review = true
+require_security_review = true
+
+[pr_description]
+# 自动生成 PR 描述
+auto_describe = true
+publish_description_as_comment = false
+
+extra_instructions = """
+生成中文 PR 描述:
+1. 改动类型(功能/Bug修复/重构)
+2. 改动说明(为什么改?改了什么?)
+3. 测试情况
+"""
+
+[pr_code_suggestions]
+# 代码改进建议（手动触发）
+auto_improve = false
+
+extra_instructions = """
+中文改进建议:
+1. 性能优化(useMemo/useCallback/懒加载)
+2. 代码重构(提取重复/简化逻辑)
+3. 类型安全(避免any/类型守卫)
+4. 错误处理(try-catch/错误边界)
+"""
+
+[pr_questions]
+# 智能问答 - 优化版
+enable = true
+
+extra_instructions = """
+简洁回答代码问题(中文)
+"""
+
+[github]
+# GitHub 集成配置
+publish_review = true
+publish_review_comment = true
+publish_labels = true
+publish_inline_comments = true

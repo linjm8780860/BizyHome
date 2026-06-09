@@ -1,0 +1,15 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect
+    width="20"
+    height="20"
+    rx="10"
+    fill="currentColor"
+  />
+  <path
+    d="M7.5 4.75L15.5 9.75L7.5 14.75V4.75Z"
+    stroke="white"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+  />
+</svg>
+

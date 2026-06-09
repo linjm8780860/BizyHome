@@ -1,0 +1,461 @@
+# i18n Hardcoded Chinese Report
+
+Generated at: 2026-06-03T08:51:59.126Z
+
+## Summary
+
+- Total matches: 1771
+- Likely visible: 1305
+- High priority: 549
+- Actionable visible: 811
+- Review needed: 425
+- Low priority: 41
+- Ignored console/import/export: 0
+- Files with matches: 202
+- Filters: none
+
+## By Module
+
+- other: 1174
+- legal-static: 342
+- user-center: 154
+- comfy-playground: 39
+- community: 34
+- api-route: 24
+- workbench: 1
+- auth-certification: 1
+- records: 1
+- creation-userspace: 1
+
+## By Surface
+
+- legal: 494
+- ui: 450
+- internal: 258
+- toast-confirm: 162
+- constant: 142
+- attribute: 126
+- template: 68
+- throw-error: 25
+- api: 24
+- backup: 17
+- metadata: 5
+
+## Actionable By Module
+
+- other: 792
+- comfy-playground: 16
+- community: 3
+
+## Top Files
+
+- src/app/pc/privacy-policy/page.tsx: 171
+- src/app/wap/privacy-policy/page.tsx: 171
+- src/components/pc/dialog/configs/CommunityConfig.tsx: 89
+- src/app/pc/user-agreement/page.tsx: 76
+- src/app/wap/user-agreement/page.tsx: 76
+- src/components/common/markdown/Index.tsx: 40
+- src/components/common/MaskEditor/managers/UIManager.ts: 37
+- src/components/pc/dialog/configs/ModelSelectConfig.tsx: 35
+- src/lib/constants/schema.ts: 35
+- src/utils/idCardValidation.ts: 35
+- src/components/pc/dialog/DetailDialog.tsx: 34
+- src/components/pc/modelzoo/detail/apidoc/utils/apiDocUtils.ts: 32
+- src/components/pc/modelzoo/detail/playground/validateField.ts: 25
+- src/components/common/MaskEditor/QuickImageEditor.tsx: 24
+- src/app/pc/gift/page.tsx: 19
+- src/components/common/widgets/select-model/index.tsx: 19
+- src/components/pc/modelzoo/detail/playground/fields/MediaUploadField.tsx: 19
+- src/app/pc/community/components/ModelList.backup.tsx: 17
+- src/components/common/upload/vUploadMultipleImages.tsx: 17
+- src/components/pc/models/JsonForm.tsx: 16
+- src/lib/communityMetadata.ts: 15
+- src/components/common/upload/useUpload.ts: 14
+- src/components/common/upload/vUploadImage.tsx: 14
+- src/components/common/ui/vUploadImageNoWebp.tsx: 13
+- src/components/pc/models/notification/NotificationList.tsx: 13
+- src/utils/utils.ts: 13
+- src/components/common/upload/index.tsx: 12
+- src/components/common/upload/playground/vUploadMultipleImages.tsx: 12
+- src/components/pc/models/RunWithQueueButton.tsx: 12
+- src/components/pc/models/TaskSidebar.tsx: 12
+- src/components/pc/models/TextViewer.tsx: 12
+- src/components/ui/use-payment-status.ts: 12
+- src/hooks/use-payment-status.ts: 12
+- src/components/common/CliDownload.tsx: 10
+- src/components/pc/modelzoo/detail/playground/AudioOutputPlayer.tsx: 10
+- src/utils/clientFetch.ts: 10
+- src/components/pc/models/ComfyUIToolbar.tsx: 9
+- src/components/pc/models/ModelViewer.tsx: 9
+- src/components/pc/models/homeHead-bf.tsx: 9
+- src/components/pc/models/notification/NotificationDetailModal.tsx: 9
+
+## Actionable Examples
+
+- src/app/pc/community/app/[id]/page.tsx:76:32 [community/template/template] "`${detail.name} - BizyAir AI 应用详情`"
+- src/app/pc/community/models/[type]/[id]/page.tsx:54:7 [community/template/template] "`${model.name}${selectedVersion?.version ? ` ${selectedVersion.version}` : ''} - BizyAir ${model?....
+- src/app/pc/dynamics/page.tsx:114:40 [other/attribute/jsx-attr:title] "新动态"
+- src/app/pc/dynamics/page.tsx:149:23 [other/ui/jsx-text] "以上为新消息"
+- src/app/pc/dynamics/page.tsx:165:60 [other/ui/jsx-text] "正在加载更多..."
+- src/app/pc/dynamics/page.tsx:169:58 [other/ui/jsx-text] "没有更多内容了"
+- src/app/pc/dynamics/page.tsx:175:70 [other/ui/jsx-text] "暂无最新动态"
+- src/app/pc/dynamics/page.tsx:177:15 [other/ui/jsx-text] "关注有趣的创作者或者加入热门社区，在这里发现更多灵感。"
+- src/app/pc/gift/page.tsx:154:24 [other/ui/property:text] "已兑换"
+- src/app/pc/gift/page.tsx:156:24 [other/ui/property:text] "处理中"
+- src/app/pc/gift/page.tsx:158:24 [other/ui/property:text] "兑换失败"
+- src/app/pc/gift/page.tsx:160:24 [other/ui/property:text] "未知"
+- src/app/pc/gift/page.tsx:171:15 [other/ui/jsx-text] "兑换奖励"
+- src/app/pc/gift/page.tsx:174:15 [other/ui/jsx-text] "请在下方输入您的兑换码，点击兑换按钮即可获得相应奖励"
+- src/app/pc/gift/page.tsx:191:15 [other/ui/jsx-text] "兑换码通常为6-10位字母数字组合，区分大小写"
+- src/app/pc/gift/page.tsx:199:15 [other/ui/jsx-text] "兑换记录"
+- src/app/pc/gift/page.tsx:200:74 [other/ui/jsx-text] "加载中..."
+- src/app/pc/gift/page.tsx:205:63 [other/ui/jsx-text] "暂无兑换记录"
+- src/app/pc/gift/page.tsx:222:35 [other/template/template] "`兑换码: ${record.code}`"
+- src/app/pc/gift/page.tsx:223:35 [other/template/template] "`类型: ${record.biz_item_type}`"
+- src/app/pc/gift/page.tsx:307:64 [other/ui/jsx-text] "兑换成功"
+- src/app/pc/gift/page.tsx:310:19 [other/ui/jsx-text] "恭喜获得："
+- src/app/pc/gift/page.tsx:322:19 [other/ui/jsx-text] "我知道了"
+- src/app/pc/input/page.tsx:13:49 [other/ui/jsx-text] "多图上传示例"
+- src/app/pc/input/page.tsx:14:39 [other/ui/jsx-text] "鼠标悬停展开图片，移出收起（扑克牌效果）"
+- src/app/pc/input/page.tsx:42:58 [other/ui/jsx-text] "已上传图片URL:"
+- src/app/pc/layout-bf.tsx:5:10 [other/metadata/metadata:title] "BizyAir: 基于ComfyUI的即开即用的云端AI创作空间"
+- src/app/pc/layout-bf.tsx:6:16 [other/metadata/metadata:description] "稳定、高效、变现——云端ComfyUI全托管方案，开放AI应用市场，让创意轻松变现。"
+- src/app/pc/modelzoo/page.tsx:5:10 [other/metadata/metadata:title] "模型服务 | BizyAir"
+- src/app/pc/open-source/page.tsx:97:69 [other/ui/jsx-text] "BizyAir 生态社区"
+- src/app/pc/open-source/page.tsx:99:15 [other/ui/jsx-text] "众多优秀的项目基于 BizyAir API 二次开发，BizyAir 为 AIGC 社区提供稳定、强大、快速、智能的底层能力。"
+- src/app/pc/open-source/page.tsx:105:64 [other/ui/jsx-text] "加入我们的项目"
+- src/app/pc/open-source/page.tsx:107:17 [other/ui/jsx-text] "您将获得：价值1000元的BZ金币；可供300人使用的金币兑换券"
+- src/app/pc/open-source/page.tsx:115:17 [other/ui/jsx-text] "填写问卷"
+- src/app/pc/open-source/page.tsx:127:65 [other/ui/jsx-text] "加载中..."
+- src/app/pc/open-source/page.tsx:131:70 [other/attribute/jsx-attr:alt] "暂无内容"
+- src/app/pc/open-source/page.tsx:143:47 [other/ui/jsx-text] "加载更多..."
+- src/app/pc/search/components/McpGrid.tsx:138:39 [other/ui/jsx-text] "暂无MCP服务器"
+- src/app/pc/search/components/McpGrid.tsx:139:34 [other/ui/jsx-text] "尝试调整搜索条件或发布新的MCP服务器"
+- src/app/pc/search/components/McpItem.tsx:61:38 [other/attribute/jsx-attr:alt] "MCP图标"
+- src/app/pc/search/components/ModelList.tsx:624:45 [other/ui/jsx-text] "没有找到相关内容"
+- src/app/pc/search/page.tsx:144:49 [other/ui/jsx-text] "搜索结果"
+- src/app/pc/search/page.tsx:148:29 [other/attribute/jsx-attr:placeholder] "搜索"
+- src/app/pc/tester-e7f3a9b2c8d14f6e85b1c0d3e9f8a123/page.tsx:78:21 [other/attribute/jsx-attr:placeholder] "请输入内容"
+- src/app/wap/community/app/[id]/page.tsx:73:32 [community/template/template] "`${detail.name} - BizyAir AI 应用`"
+- src/app/wap/home/advantage1.tsx:18:76 [other/ui/jsx-text] "无需搭建复杂环境"
+- src/app/wap/home/advantage1.tsx:20:11 [other/ui/jsx-text] "API 之间由于接口规范、数据格式等诸多因素限制，往往不可组合使用，极大地局限了创作者的发挥空间。与之相反，BizyAir 模型可自由组合。增加了用户的使用ComfyUI的自由程度和开放度。"
+- src/app/wap/home/advantage2.tsx:18:76 [other/ui/jsx-text] "简化操作流程"
+- src/app/wap/home/advantage2.tsx:20:11 [other/ui/jsx-text] "对于不熟悉编程和 API 调用的用户来说，BizyAir 通过可视化的节点操作，让用户无需编写代码即可实现各种功能，降低了使用门槛，使操作更加直观和便捷。"
+- src/app/wap/home/advantage3.tsx:18:76 [other/ui/jsx-text] "一站式解决方案"
+- src/app/wap/home/advantage3.tsx:20:11 [other/ui/jsx-text] "不仅仅是提供接口，还集成了一系列的功能和资源，如预加载的模型、工作流等，是一个综合性的解决方案，而 API 通常只是提供了基本的接口，需要用户自己去整合和开发更多的功能。"
+- src/app/wap/home/homBizyLink.tsx:23:13 [other/attribute/jsx-attr:alt] "BizyLink界面"
+- src/app/wap/home/homeExample.tsx:27:64 [other/ui/jsx-text] "抠图"
+- src/app/wap/home/homeExample.tsx:29:11 [other/ui/jsx-text] "BizyAir能够自动精准的识别场景中的各类物品，无论是处于前景的细小物件，还是画面中的人物主体，都能迅速且准确地分辨出来。"
+- src/app/wap/home/homeExample.tsx:47:64 [other/ui/jsx-text] "背景图替换"
+- src/app/wap/home/homeExample.tsx:49:11 [other/ui/jsx-text] "它具备极其精准的人物识别能力，能够迅速锁定图片中的人物主体。能够在确保人物保持完全不变的情况下，对背景进行随心所欲的替换。"
+- src/app/wap/home/homeExample.tsx:67:64 [other/ui/jsx-text] "高清修复"
+- src/app/wap/home/homeExample.tsx:69:11 [other/ui/jsx-text] "BizyAir 使用 Flux 的高清修复，它借助强大的 AI 能力，能够精准地还原图像原本的模样。在处理模糊细节方面，表现堪称卓越。"
+- src/app/wap/home/introduceLeft.tsx:20:65 [other/ui/jsx-text] "丰富的功能与模型支持"
+- src/app/wap/home/introduceLeft.tsx:28:13 [other/ui/jsx-text] "在功能和模型支持方面，BizyAir 表现得极为出色。它支持 sd3.5、sdxl、controlnet、flux 等多种主流模型和节点，用户无需手动搭建复杂的工作流程，就能轻松实现多种创意效果。"
+- src/app/wap/home/introduceRight.tsx:20:65 [other/ui/jsx-text] "常用设计软件之间的互联"
+- src/app/wap/home/introduceRight.tsx:28:13 [other/ui/jsx-text] "在Photoshop，Krita，Blender中可以使用BizyAir算力，调用Flux,SD3.5等，达到既开即用。"
+- src/app/wap/layout.tsx:4:10 [other/metadata/metadata:title] "BizyAir: 基于ComfyUI的即开即用的云端AI创作空间 - 移动版"
+- src/app/wap/layout.tsx:5:16 [other/metadata/metadata:description] "稳定、高效、变现——云端ComfyUI全托管方案，开放AI应用市场，让创意轻松变现。"
+- src/app/wap/pc-only/page.tsx:43:13 [other/ui/jsx-text] "当前页面仅支持在 PC 端查看"
+- src/app/wap/pc-only/page.tsx:48:11 [other/ui/jsx-text] "您正在访问的页面功能较复杂，暂未适配移动端。"
+- src/app/wap/pc-only/page.tsx:50:11 [other/ui/jsx-text] "请在电脑上打开以获得更好的使用体验。"
+- src/app/wap/pc-only/page.tsx:58:13 [other/ui/jsx-text] "回到首页"
+- src/app/wap/pc-only/page.tsx:70:13 [other/ui/jsx-text] "返回上一页"
+- src/app/wap/pc-only/page.tsx:79:19 [other/template/template] "`${countdown} 秒后自动返回首页`"
+- src/components/common/CliDownload.tsx:63:16 [other/toast-confirm/call:toast] "错误"
+- src/components/common/CliDownload.tsx:66:22 [other/toast-confirm/call:toast] "获取 CLI 工具信息失败，请稍后重试"
+- src/components/common/CliDownload.tsx:114:14 [other/toast-confirm/call:toast] "下载已开始"
+- src/components/common/CliDownload.tsx:115:20 [other/toast-confirm/call:toast] "`正在下载 ${filename}`"
+- src/components/common/CliDownload.tsx:136:11 [other/ui/jsx-text] "使用命令行工具发布"
+- src/components/common/CliDownload.tsx:152:23 [other/ui/jsx-text] "最新版本:"
+- src/components/common/CliDownload.tsx:160:23 [other/ui/jsx-text] "如何使用?"
+- src/components/common/CliDownload.tsx:173:55 [other/ui/jsx-text] "加载中..."
+- src/components/common/CliDownload.tsx:219:55 [other/ui/jsx-text] "无法加载下载信息"
+- src/components/common/FilterOptions.tsx:186:27 [other/attribute/jsx-attr:placeholder] "搜索"
+- src/components/common/MaskEditor/EditorConfirmDialog.tsx:38:13 [other/ui/jsx-text] "取消"
+- src/components/common/MaskEditor/EditorConfirmDialog.tsx:44:13 [other/ui/jsx-text] "确认"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:143:60 [other/ui/property:label] "抓手"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:144:68 [other/ui/property:label] "遮罩"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:145:70 [other/ui/property:label] "画笔"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:146:66 [other/ui/property:label] "橡皮擦"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:147:62 [other/ui/property:label] "剪裁"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:148:62 [other/ui/property:label] "翻转"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:645:66 [other/ui/jsx-text] "快速图片编辑"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:700:31 [other/ui/jsx-text] "选择翻转方向"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:708:37 [other/ui/jsx-text] "水平翻转"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:716:37 [other/ui/jsx-text] "垂直翻转"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:747:87 [other/ui/jsx-text] "颜色"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:775:35 [other/attribute/jsx-attr:content] "清空所有编辑"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:786:35 [other/attribute/jsx-attr:content] "撤销"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:795:35 [other/attribute/jsx-attr:content] "重做"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:806:35 [other/attribute/jsx-attr:content] "重置缩放"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:821:37 [other/attribute/jsx-attr:content] "全屏编辑"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:843:57 [other/ui/jsx-text] "加载图片中..."
+- src/components/common/MaskEditor/QuickImageEditor.tsx:862:15 [other/ui/jsx-text] "取消"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:872:19 [other/ui/jsx-text] "保存中..."
+- src/components/common/MaskEditor/QuickImageEditor.tsx:877:19 [other/ui/jsx-text] "保存"
+- src/components/common/MaskEditor/managers/QuickUIManager.ts:430:24 [other/toast-confirm/call:showErrorToast] "图片加载失败，文件过大（最大 15MB）"
+- src/components/common/MaskEditor/managers/UIManager.ts:1670:24 [other/toast-confirm/call:showErrorToast] "图片加载失败，文件过大（最大 15MB）"
+- src/components/common/QrCodeDisplay.tsx:61:15 [other/ui/jsx-text] "加载中..."
+- src/components/common/QrCodeDisplay.tsx:70:13 [other/attribute/jsx-attr:alt] "二维码"
+- src/components/common/SmartImage.tsx:90:41 [other/ui/jsx-text] "暂无图片"
+- src/components/common/markdown/Index.tsx:269:18 [other/toast-confirm/call:toast] "内容过长"
+- src/components/common/markdown/Index.tsx:270:24 [other/toast-confirm/call:toast] "`粘贴的内容将超出最大长度限制 (最多 ${maxLength} 字符)，请分段粘贴或删减内容。`"
+- src/components/common/markdown/Index.tsx:279:18 [other/toast-confirm/call:toast] "含过多复杂格式"
+- src/components/common/markdown/Index.tsx:280:24 [other/toast-confirm/call:toast] "粘贴的内容包含过多不可见的格式或标签，请清除格式（纯文本粘贴）或分段重试。"
+- src/components/common/markdown/Index.tsx:316:18 [other/toast-confirm/call:toast] "内容过长"
+- src/components/common/markdown/Index.tsx:317:24 [other/toast-confirm/call:toast] "`已达到最大长度限制 (最多 ${maxLength} 字符)，无法继续输入。`"
+- src/components/common/markdown/Index.tsx:326:18 [other/toast-confirm/call:toast] "含过多复杂格式"
+- src/components/common/markdown/Index.tsx:327:24 [other/toast-confirm/call:toast] "内容包含过多不可见格式或标签，无法继续输入。请精简内容。"
+- src/components/common/markdown/Index.tsx:360:16 [other/toast-confirm/call:toast] "文件类型错误"
+- src/components/common/markdown/Index.tsx:361:22 [other/toast-confirm/call:toast] "只支持图片文件 (jpg, png, gif, webp)"
+- src/components/common/markdown/Index.tsx:371:16 [other/toast-confirm/call:toast] "文件过大"
+- src/components/common/markdown/Index.tsx:372:22 [other/toast-confirm/call:toast] "图片大小不能超过 20MB"
+- src/components/common/markdown/Index.tsx:390:18 [other/toast-confirm/call:toast] "上传成功"
+- src/components/common/markdown/Index.tsx:391:24 [other/toast-confirm/call:toast] "`成功上传 ${urls.length} 张图片`"
+- src/components/common/markdown/Index.tsx:396:18 [other/toast-confirm/call:toast] "部分上传失败"
+- src/components/common/markdown/Index.tsx:397:24 [other/toast-confirm/call:toast] "部分文件上传失败"
+- src/components/common/markdown/Index.tsx:404:16 [other/toast-confirm/call:toast] "上传失败"
+- src/components/common/markdown/Index.tsx:405:22 [other/toast-confirm/call:toast] "上传失败，请重试"
+- src/components/common/markdown/Index.tsx:428:18 [other/toast-confirm/call:toast] "无法添加图片"
+- src/components/common/markdown/Index.tsx:429:24 [other/toast-confirm/call:toast] "`添加 ${files.length} 张图片会超出长度限制（需要 ${additionalLength + newlineLength} 个字符）`"
+- src/components/common/markdown/Index.tsx:454:16 [other/toast-confirm/call:toast] "文件类型错误"
+- src/components/common/markdown/Index.tsx:455:22 [other/toast-confirm/call:toast] "只支持视频文件 (mp4, webm, ogg, avi, mov)"
+- src/components/common/markdown/Index.tsx:465:16 [other/toast-confirm/call:toast] "文件过大"
+- src/components/common/markdown/Index.tsx:466:22 [other/toast-confirm/call:toast] "视频大小不能超过 100MB"
+- src/components/common/markdown/Index.tsx:485:18 [other/toast-confirm/call:toast] "上传成功"
+- src/components/common/markdown/Index.tsx:486:24 [other/toast-confirm/call:toast] "`成功上传 ${urls.length} 个视频`"
+- src/components/common/markdown/Index.tsx:513:18 [other/toast-confirm/call:toast] "无法添加视频"
+- src/components/common/markdown/Index.tsx:514:24 [other/toast-confirm/call:toast] "`添加 ${files.length} 个视频会超出长度限制（需要 ${additionalLength + newlineLength} 个字符）`"
+- src/components/common/markdown/Index.tsx:527:13 [other/template/template] "`<video controls width=\"100%\" style=\"max-width: 600px;\">\\n <source src=\"${url}\" type=\"vide...
+- src/components/common/markdown/Index.tsx:542:49 [other/ui/property:title] "上传图片"
+- src/components/common/markdown/Index.tsx:563:49 [other/ui/property:title] "上传视频"
+- src/components/common/markdown/Index.tsx:626:11 [other/ui/jsx-text] "Markdown 编辑器 - 全屏模式"
+- src/components/common/markdown/Index.tsx:641:78 [other/ui/jsx-text] "(有效内容)"
+- src/components/common/markdown/Index.tsx:643:75 [other/ui/jsx-text] "% 剩余)"
+- src/components/common/markdown/Index.tsx:686:13 [other/ui/jsx-text] "正在上传..."
+- src/components/common/markdown/Index.tsx:702:73 [other/ui/jsx-text] "% 剩余)"
+- src/components/common/ui/vConfirm.tsx:48:42 [other/ui/jsx-text] "确认框"
+- src/components/common/ui/vDatePicker.tsx:146:21 [other/attribute/jsx-attr:timeCaption] "时间"
+- src/components/common/ui/vUploadImageNoWebp.tsx:196:22 [other/toast-confirm/call:showErrorToast] "文件格式不对，只支持图片或者视频。"
+- src/components/common/ui/vUploadImageNoWebp.tsx:213:24 [other/toast-confirm/call:showErrorToast] "暂不支持 WebM 视频，请选择 mp4、mov 等格式。"
+- src/components/common/ui/vUploadImageNoWebp.tsx:224:24 [other/toast-confirm/call:showErrorToast] "`文件大小不能超过${maxSizeText}，请选择较小的文件。`"
+- src/components/common/ui/vUploadImageNoWebp.tsx:236:26 [other/toast-confirm/call:showErrorToast] "该视频无法播放，请选择其他视频文件。"
+- src/components/common/ui/vUploadImageNoWebp.tsx:249:26 [other/toast-confirm/call:showErrorToast] "图片尺寸不能超过8192x8192像素，请选择较小的图片。"
+- src/components/common/ui/vUploadImageNoWebp.tsx:318:24 [other/toast-confirm/call:showErrorToast] "上传失败，请重试"
+- src/components/common/ui/vUploadImageNoWebp.tsx:363:22 [other/toast-confirm/call:showErrorToast] "保存失败，请重试"
+- src/components/common/ui/vUploadImageNoWebp.tsx:518:19 [other/attribute/jsx-attr:alt] "上传预览"
+- src/components/common/ui/vUploadImageNoWebp.tsx:534:27 [other/attribute/jsx-attr:content] "编辑图片"
+- src/components/common/upload/SortableImageItem.tsx:119:22 [other/attribute/jsx-attr:alt] "上传图片"
+- src/components/common/upload/index.tsx:109:14 [other/template/template] "`JSON 文件大小不能超过 10MB，当前文件大小为 ${(file.size / 1024 / 1024).toFixed(2)}MB`"
+- src/components/common/upload/index.tsx:127:18 [other/template/template] "`不支持的文件类型。仅支持以下格式: ${allowedExtensions}`"
+- src/components/common/upload/index.tsx:176:59 [other/ui/jsx-text] "正在计算文件哈希..."
+- src/components/common/upload/index.tsx:210:66 [other/ui/jsx-text] "点击或拖拽文件上传"
+- src/components/common/upload/index.tsx:228:26 [other/attribute/jsx-attr:aria-label] "关闭错误提示"
+
+## High Priority Examples
+
+- src/app/pc/dynamics/page.tsx:114:40 [other/attribute/jsx-attr:title] "新动态"
+- src/app/pc/dynamics/page.tsx:149:23 [other/ui/jsx-text] "以上为新消息"
+- src/app/pc/dynamics/page.tsx:165:60 [other/ui/jsx-text] "正在加载更多..."
+- src/app/pc/dynamics/page.tsx:169:58 [other/ui/jsx-text] "没有更多内容了"
+- src/app/pc/dynamics/page.tsx:175:70 [other/ui/jsx-text] "暂无最新动态"
+- src/app/pc/dynamics/page.tsx:177:15 [other/ui/jsx-text] "关注有趣的创作者或者加入热门社区，在这里发现更多灵感。"
+- src/app/pc/gift/page.tsx:171:15 [other/ui/jsx-text] "兑换奖励"
+- src/app/pc/gift/page.tsx:174:15 [other/ui/jsx-text] "请在下方输入您的兑换码，点击兑换按钮即可获得相应奖励"
+- src/app/pc/gift/page.tsx:191:15 [other/ui/jsx-text] "兑换码通常为6-10位字母数字组合，区分大小写"
+- src/app/pc/gift/page.tsx:199:15 [other/ui/jsx-text] "兑换记录"
+- src/app/pc/gift/page.tsx:200:74 [other/ui/jsx-text] "加载中..."
+- src/app/pc/gift/page.tsx:205:63 [other/ui/jsx-text] "暂无兑换记录"
+- src/app/pc/gift/page.tsx:307:64 [other/ui/jsx-text] "兑换成功"
+- src/app/pc/gift/page.tsx:310:19 [other/ui/jsx-text] "恭喜获得："
+- src/app/pc/gift/page.tsx:322:19 [other/ui/jsx-text] "我知道了"
+- src/app/pc/input/page.tsx:13:49 [other/ui/jsx-text] "多图上传示例"
+- src/app/pc/input/page.tsx:14:39 [other/ui/jsx-text] "鼠标悬停展开图片，移出收起（扑克牌效果）"
+- src/app/pc/input/page.tsx:42:58 [other/ui/jsx-text] "已上传图片URL:"
+- src/app/pc/layout-bf.tsx:5:10 [other/metadata/metadata:title] "BizyAir: 基于ComfyUI的即开即用的云端AI创作空间"
+- src/app/pc/layout-bf.tsx:6:16 [other/metadata/metadata:description] "稳定、高效、变现——云端ComfyUI全托管方案，开放AI应用市场，让创意轻松变现。"
+- src/app/pc/modelzoo/page.tsx:5:10 [other/metadata/metadata:title] "模型服务 | BizyAir"
+- src/app/pc/open-source/page.tsx:97:69 [other/ui/jsx-text] "BizyAir 生态社区"
+- src/app/pc/open-source/page.tsx:99:15 [other/ui/jsx-text] "众多优秀的项目基于 BizyAir API 二次开发，BizyAir 为 AIGC 社区提供稳定、强大、快速、智能的底层能力。"
+- src/app/pc/open-source/page.tsx:105:64 [other/ui/jsx-text] "加入我们的项目"
+- src/app/pc/open-source/page.tsx:107:17 [other/ui/jsx-text] "您将获得：价值1000元的BZ金币；可供300人使用的金币兑换券"
+- src/app/pc/open-source/page.tsx:115:17 [other/ui/jsx-text] "填写问卷"
+- src/app/pc/open-source/page.tsx:127:65 [other/ui/jsx-text] "加载中..."
+- src/app/pc/open-source/page.tsx:131:70 [other/attribute/jsx-attr:alt] "暂无内容"
+- src/app/pc/open-source/page.tsx:143:47 [other/ui/jsx-text] "加载更多..."
+- src/app/pc/search/components/McpGrid.tsx:138:39 [other/ui/jsx-text] "暂无MCP服务器"
+- src/app/pc/search/components/McpGrid.tsx:139:34 [other/ui/jsx-text] "尝试调整搜索条件或发布新的MCP服务器"
+- src/app/pc/search/components/McpItem.tsx:61:38 [other/attribute/jsx-attr:alt] "MCP图标"
+- src/app/pc/search/components/ModelList.tsx:624:45 [other/ui/jsx-text] "没有找到相关内容"
+- src/app/pc/search/page.tsx:144:49 [other/ui/jsx-text] "搜索结果"
+- src/app/pc/search/page.tsx:148:29 [other/attribute/jsx-attr:placeholder] "搜索"
+- src/app/pc/tester-e7f3a9b2c8d14f6e85b1c0d3e9f8a123/page.tsx:78:21 [other/attribute/jsx-attr:placeholder] "请输入内容"
+- src/app/wap/home/advantage1.tsx:18:76 [other/ui/jsx-text] "无需搭建复杂环境"
+- src/app/wap/home/advantage1.tsx:20:11 [other/ui/jsx-text] "API 之间由于接口规范、数据格式等诸多因素限制，往往不可组合使用，极大地局限了创作者的发挥空间。与之相反，BizyAir 模型可自由组合。增加了用户的使用ComfyUI的自由程度和开放度。"
+- src/app/wap/home/advantage2.tsx:18:76 [other/ui/jsx-text] "简化操作流程"
+- src/app/wap/home/advantage2.tsx:20:11 [other/ui/jsx-text] "对于不熟悉编程和 API 调用的用户来说，BizyAir 通过可视化的节点操作，让用户无需编写代码即可实现各种功能，降低了使用门槛，使操作更加直观和便捷。"
+- src/app/wap/home/advantage3.tsx:18:76 [other/ui/jsx-text] "一站式解决方案"
+- src/app/wap/home/advantage3.tsx:20:11 [other/ui/jsx-text] "不仅仅是提供接口，还集成了一系列的功能和资源，如预加载的模型、工作流等，是一个综合性的解决方案，而 API 通常只是提供了基本的接口，需要用户自己去整合和开发更多的功能。"
+- src/app/wap/home/homBizyLink.tsx:23:13 [other/attribute/jsx-attr:alt] "BizyLink界面"
+- src/app/wap/home/homeExample.tsx:27:64 [other/ui/jsx-text] "抠图"
+- src/app/wap/home/homeExample.tsx:29:11 [other/ui/jsx-text] "BizyAir能够自动精准的识别场景中的各类物品，无论是处于前景的细小物件，还是画面中的人物主体，都能迅速且准确地分辨出来。"
+- src/app/wap/home/homeExample.tsx:47:64 [other/ui/jsx-text] "背景图替换"
+- src/app/wap/home/homeExample.tsx:49:11 [other/ui/jsx-text] "它具备极其精准的人物识别能力，能够迅速锁定图片中的人物主体。能够在确保人物保持完全不变的情况下，对背景进行随心所欲的替换。"
+- src/app/wap/home/homeExample.tsx:67:64 [other/ui/jsx-text] "高清修复"
+- src/app/wap/home/homeExample.tsx:69:11 [other/ui/jsx-text] "BizyAir 使用 Flux 的高清修复，它借助强大的 AI 能力，能够精准地还原图像原本的模样。在处理模糊细节方面，表现堪称卓越。"
+- src/app/wap/home/introduceLeft.tsx:20:65 [other/ui/jsx-text] "丰富的功能与模型支持"
+- src/app/wap/home/introduceLeft.tsx:28:13 [other/ui/jsx-text] "在功能和模型支持方面，BizyAir 表现得极为出色。它支持 sd3.5、sdxl、controlnet、flux 等多种主流模型和节点，用户无需手动搭建复杂的工作流程，就能轻松实现多种创意效果。"
+- src/app/wap/home/introduceRight.tsx:20:65 [other/ui/jsx-text] "常用设计软件之间的互联"
+- src/app/wap/home/introduceRight.tsx:28:13 [other/ui/jsx-text] "在Photoshop，Krita，Blender中可以使用BizyAir算力，调用Flux,SD3.5等，达到既开即用。"
+- src/app/wap/layout.tsx:4:10 [other/metadata/metadata:title] "BizyAir: 基于ComfyUI的即开即用的云端AI创作空间 - 移动版"
+- src/app/wap/layout.tsx:5:16 [other/metadata/metadata:description] "稳定、高效、变现——云端ComfyUI全托管方案，开放AI应用市场，让创意轻松变现。"
+- src/app/wap/pc-only/page.tsx:43:13 [other/ui/jsx-text] "当前页面仅支持在 PC 端查看"
+- src/app/wap/pc-only/page.tsx:48:11 [other/ui/jsx-text] "您正在访问的页面功能较复杂，暂未适配移动端。"
+- src/app/wap/pc-only/page.tsx:50:11 [other/ui/jsx-text] "请在电脑上打开以获得更好的使用体验。"
+- src/app/wap/pc-only/page.tsx:58:13 [other/ui/jsx-text] "回到首页"
+- src/app/wap/pc-only/page.tsx:70:13 [other/ui/jsx-text] "返回上一页"
+- src/components/common/CliDownload.tsx:63:16 [other/toast-confirm/call:toast] "错误"
+- src/components/common/CliDownload.tsx:66:22 [other/toast-confirm/call:toast] "获取 CLI 工具信息失败，请稍后重试"
+- src/components/common/CliDownload.tsx:114:14 [other/toast-confirm/call:toast] "下载已开始"
+- src/components/common/CliDownload.tsx:115:20 [other/toast-confirm/call:toast] "`正在下载 ${filename}`"
+- src/components/common/CliDownload.tsx:136:11 [other/ui/jsx-text] "使用命令行工具发布"
+- src/components/common/CliDownload.tsx:152:23 [other/ui/jsx-text] "最新版本:"
+- src/components/common/CliDownload.tsx:160:23 [other/ui/jsx-text] "如何使用?"
+- src/components/common/CliDownload.tsx:173:55 [other/ui/jsx-text] "加载中..."
+- src/components/common/CliDownload.tsx:219:55 [other/ui/jsx-text] "无法加载下载信息"
+- src/components/common/FilterOptions.tsx:186:27 [other/attribute/jsx-attr:placeholder] "搜索"
+- src/components/common/MaskEditor/EditorConfirmDialog.tsx:38:13 [other/ui/jsx-text] "取消"
+- src/components/common/MaskEditor/EditorConfirmDialog.tsx:44:13 [other/ui/jsx-text] "确认"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:645:66 [other/ui/jsx-text] "快速图片编辑"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:700:31 [other/ui/jsx-text] "选择翻转方向"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:708:37 [other/ui/jsx-text] "水平翻转"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:716:37 [other/ui/jsx-text] "垂直翻转"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:747:87 [other/ui/jsx-text] "颜色"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:775:35 [other/attribute/jsx-attr:content] "清空所有编辑"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:786:35 [other/attribute/jsx-attr:content] "撤销"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:795:35 [other/attribute/jsx-attr:content] "重做"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:806:35 [other/attribute/jsx-attr:content] "重置缩放"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:821:37 [other/attribute/jsx-attr:content] "全屏编辑"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:843:57 [other/ui/jsx-text] "加载图片中..."
+- src/components/common/MaskEditor/QuickImageEditor.tsx:862:15 [other/ui/jsx-text] "取消"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:872:19 [other/ui/jsx-text] "保存中..."
+- src/components/common/MaskEditor/QuickImageEditor.tsx:877:19 [other/ui/jsx-text] "保存"
+- src/components/common/MaskEditor/managers/QuickUIManager.ts:430:24 [other/toast-confirm/call:showErrorToast] "图片加载失败，文件过大（最大 15MB）"
+- src/components/common/MaskEditor/managers/UIManager.ts:1670:24 [other/toast-confirm/call:showErrorToast] "图片加载失败，文件过大（最大 15MB）"
+- src/components/common/QrCodeDisplay.tsx:61:15 [other/ui/jsx-text] "加载中..."
+- src/components/common/QrCodeDisplay.tsx:70:13 [other/attribute/jsx-attr:alt] "二维码"
+- src/components/common/SmartImage.tsx:90:41 [other/ui/jsx-text] "暂无图片"
+- src/components/common/markdown/Index.tsx:269:18 [other/toast-confirm/call:toast] "内容过长"
+- src/components/common/markdown/Index.tsx:270:24 [other/toast-confirm/call:toast] "`粘贴的内容将超出最大长度限制 (最多 ${maxLength} 字符)，请分段粘贴或删减内容。`"
+- src/components/common/markdown/Index.tsx:279:18 [other/toast-confirm/call:toast] "含过多复杂格式"
+- src/components/common/markdown/Index.tsx:280:24 [other/toast-confirm/call:toast] "粘贴的内容包含过多不可见的格式或标签，请清除格式（纯文本粘贴）或分段重试。"
+- src/components/common/markdown/Index.tsx:316:18 [other/toast-confirm/call:toast] "内容过长"
+- src/components/common/markdown/Index.tsx:317:24 [other/toast-confirm/call:toast] "`已达到最大长度限制 (最多 ${maxLength} 字符)，无法继续输入。`"
+- src/components/common/markdown/Index.tsx:326:18 [other/toast-confirm/call:toast] "含过多复杂格式"
+- src/components/common/markdown/Index.tsx:327:24 [other/toast-confirm/call:toast] "内容包含过多不可见格式或标签，无法继续输入。请精简内容。"
+- src/components/common/markdown/Index.tsx:360:16 [other/toast-confirm/call:toast] "文件类型错误"
+- src/components/common/markdown/Index.tsx:361:22 [other/toast-confirm/call:toast] "只支持图片文件 (jpg, png, gif, webp)"
+- src/components/common/markdown/Index.tsx:371:16 [other/toast-confirm/call:toast] "文件过大"
+- src/components/common/markdown/Index.tsx:372:22 [other/toast-confirm/call:toast] "图片大小不能超过 20MB"
+- src/components/common/markdown/Index.tsx:390:18 [other/toast-confirm/call:toast] "上传成功"
+- src/components/common/markdown/Index.tsx:391:24 [other/toast-confirm/call:toast] "`成功上传 ${urls.length} 张图片`"
+- src/components/common/markdown/Index.tsx:396:18 [other/toast-confirm/call:toast] "部分上传失败"
+- src/components/common/markdown/Index.tsx:397:24 [other/toast-confirm/call:toast] "部分文件上传失败"
+- src/components/common/markdown/Index.tsx:404:16 [other/toast-confirm/call:toast] "上传失败"
+- src/components/common/markdown/Index.tsx:405:22 [other/toast-confirm/call:toast] "上传失败，请重试"
+- src/components/common/markdown/Index.tsx:428:18 [other/toast-confirm/call:toast] "无法添加图片"
+- src/components/common/markdown/Index.tsx:429:24 [other/toast-confirm/call:toast] "`添加 ${files.length} 张图片会超出长度限制（需要 ${additionalLength + newlineLength} 个字符）`"
+- src/components/common/markdown/Index.tsx:454:16 [other/toast-confirm/call:toast] "文件类型错误"
+- src/components/common/markdown/Index.tsx:455:22 [other/toast-confirm/call:toast] "只支持视频文件 (mp4, webm, ogg, avi, mov)"
+- src/components/common/markdown/Index.tsx:465:16 [other/toast-confirm/call:toast] "文件过大"
+- src/components/common/markdown/Index.tsx:466:22 [other/toast-confirm/call:toast] "视频大小不能超过 100MB"
+- src/components/common/markdown/Index.tsx:485:18 [other/toast-confirm/call:toast] "上传成功"
+- src/components/common/markdown/Index.tsx:486:24 [other/toast-confirm/call:toast] "`成功上传 ${urls.length} 个视频`"
+- src/components/common/markdown/Index.tsx:513:18 [other/toast-confirm/call:toast] "无法添加视频"
+- src/components/common/markdown/Index.tsx:514:24 [other/toast-confirm/call:toast] "`添加 ${files.length} 个视频会超出长度限制（需要 ${additionalLength + newlineLength} 个字符）`"
+- src/components/common/markdown/Index.tsx:626:11 [other/ui/jsx-text] "Markdown 编辑器 - 全屏模式"
+
+## Review Examples
+
+- src/app/pc/comfy-ui/page.tsx:695:74 [comfy-playground/internal/string] "画布不存在"
+- src/app/pc/community/app/[id]/page.tsx:28:74 [community/internal/string] "BizyAir 社区 AI 应用详情"
+- src/app/pc/community/app/[id]/page.tsx:65:55 [community/internal/string] "获取应用详情失败"
+- src/app/pc/community/app/[id]/page.tsx:76:69 [community/internal/string] "AI 应用详情 - BizyAir"
+- src/app/pc/community/app/[id]/page.tsx:106:24 [community/internal/jsx-attr:initialError] "应用不存在或暂无访问权限"
+- src/app/pc/community/models/[type]/[id]/page.tsx:43:27 [community/internal/string] "获取模型详情失败"
+- src/app/pc/community/models/[type]/[id]/page.tsx:54:127 [community/internal/string] "工作流详情"
+- src/app/pc/community/models/[type]/[id]/page.tsx:54:137 [community/internal/string] "模型详情"
+- src/app/pc/community/models/[type]/[id]/page.tsx:55:7 [community/internal/string] "模型详情 - BizyAir"
+- src/app/pc/community/models/[type]/[id]/page.tsx:58:5 [community/internal/string] "BizyAir 社区模型详情"
+- src/app/pc/community/models/[type]/[id]/page.tsx:92:24 [community/internal/jsx-attr:initialError] "模型不存在或暂无访问权限"
+- src/app/pc/dynamics/page.tsx:106:66 [other/internal/jsx-attr:name] "用户"
+- src/app/pc/dynamics/page.tsx:111:25 [other/internal/jsx-attr:typeTag] "作品"
+- src/app/pc/gift/page.tsx:83:32 [other/throw-error/throw-error] "兑换失败"
+- src/app/pc/gift/page.tsx:96:59 [other/internal/string] "奖励"
+- src/app/pc/gift/page.tsx:187:28 [other/internal/string] "兑换中..."
+- src/app/pc/gift/page.tsx:187:39 [other/internal/string] "立即兑换"
+- src/app/pc/home/slideshow.tsx:58:10 [other/internal/string] "/* 导航背景 */\n          .swiper-button-prev,\n          .swiper-button-next {\n            backgroun...
+- src/app/pc/llms/modelzoo/[...endpoint]/route.ts:86:29 [other/internal/string] "获取模型详情失败"
+- src/app/pc/modelzoo/[...endpoint]/page.tsx:6:23 [other/internal/string] "模型服务详情 | BizyAir"
+- src/app/pc/modelzoo/[...endpoint]/page.tsx:8:3 [other/internal/string] "稳定、高效、变现——云端ComfyUI全托管方案，开放AI应用市场，让创意轻松变现。"
+- src/app/pc/modelzoo/[...endpoint]/page.tsx:33:29 [other/internal/string] "获取模型详情失败"
+- src/app/pc/search/components/McpGrid.tsx:72:33 [other/internal/string] "获取MCP服务器列表失败"
+- src/app/pc/search/components/McpItem.tsx:70:26 [other/internal/string] "暂无简介"
+- src/app/pc/search/components/ModelList.tsx:21:15 [other/internal/string] "加载失败，请重试"
+- src/app/pc/search/page.tsx:29:18 [other/internal/string] "AI应用"
+- src/app/pc/search/page.tsx:30:12 [other/internal/string] "模型"
+- src/app/pc/search/page.tsx:31:15 [other/internal/string] "工作流"
+- src/app/pc/search/page.tsx:33:15 [other/internal/string] "作品"
+- src/app/pc/user/bills/page.tsx:308:52 [user-center/internal/string] "月"
+- src/app/pc/user/bills/page.tsx:317:48 [user-center/internal/string] "日"
+- src/app/pc/workbench/page.tsx:442:27 [workbench/throw-error/throw-error] "网络响应异常"
+- src/app/wap/community/app/[id]/page.tsx:27:79 [community/internal/string] "BizyAir AI 应用详情"
+- src/app/wap/community/app/[id]/page.tsx:62:59 [community/internal/string] "获取应用详情失败"
+- src/app/wap/community/app/[id]/page.tsx:73:67 [community/internal/string] "AI 应用详情 - BizyAir"
+- src/app/wap/community/app/[id]/page.tsx:103:24 [community/internal/jsx-attr:initialError] "应用不存在或暂无访问权限"
+- src/app/wap/pc-only/page.tsx:77:17 [other/internal/string] "加载中..."
+- src/app/wap/pc-only/page.tsx:80:19 [other/internal/string] "正在跳转..."
+- src/components/common/CliDownload.tsx:55:25 [other/throw-error/throw-error] "获取 CLI 工具信息失败"
+- src/components/common/FilterOptions.tsx:252:42 [other/internal/jsx-attr:showSearch] "基础模型"
+- src/components/common/MaskEditor/MaskEditor.tsx:86:69 [other/internal/string] "保存失败"
+- src/components/common/MaskEditor/MaskEditor.tsx:300:27 [other/internal/string] "保存图片中..."
+- src/components/common/MaskEditor/MaskEditor.tsx:300:40 [other/internal/string] "加载图片中..."
+- src/components/common/MaskEditor/MaskEditor.tsx:314:17 [other/internal/jsx-attr:message] "关闭弹窗不会保存当前已编辑内容，是否关闭？"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:386:69 [other/internal/string] "保存失败"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:728:58 [other/internal/string] "橡皮擦大小"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:728:68 [other/internal/string] "画笔大小"
+- src/components/common/MaskEditor/QuickImageEditor.tsx:888:17 [other/internal/jsx-attr:message] "关闭弹窗不会保存当前已编辑内容，是否关闭？"
+- src/components/common/MaskEditor/managers/UIManager.ts:86:13 [other/internal/string] "保存"
+- src/components/common/MaskEditor/managers/UIManager.ts:87:15 [other/internal/string] "取消"
+- src/components/common/MaskEditor/managers/UIManager.ts:88:13 [other/internal/string] "撤销"
+- src/components/common/MaskEditor/managers/UIManager.ts:89:13 [other/internal/string] "重做"
+- src/components/common/MaskEditor/managers/UIManager.ts:90:15 [other/internal/string] "反转"
+- src/components/common/MaskEditor/managers/UIManager.ts:91:14 [other/internal/string] "清除"
+- src/components/common/MaskEditor/managers/UIManager.ts:92:15 [other/internal/string] "保存中"
+- src/components/common/MaskEditor/managers/UIManager.ts:93:22 [other/internal/string] "画笔设置"
+- src/components/common/MaskEditor/managers/UIManager.ts:94:19 [other/internal/string] "画笔形状"
+- src/components/common/MaskEditor/managers/UIManager.ts:95:18 [other/internal/string] "粗细"
+- src/components/common/MaskEditor/managers/UIManager.ts:96:16 [other/internal/string] "透明度"
+- src/components/common/MaskEditor/managers/UIManager.ts:97:17 [other/internal/string] "硬度"
+- src/components/common/MaskEditor/managers/UIManager.ts:98:27 [other/internal/string] "平滑精度"
+- src/components/common/MaskEditor/managers/UIManager.ts:99:23 [other/internal/string] "重置为默认"
+- src/components/common/MaskEditor/managers/UIManager.ts:100:28 [other/internal/string] "油漆桶设置"
+- src/components/common/MaskEditor/managers/UIManager.ts:101:18 [other/internal/string] "容差"
+- src/components/common/MaskEditor/managers/UIManager.ts:102:20 [other/internal/string] "填充透明度"
+- src/components/common/MaskEditor/managers/UIManager.ts:103:28 [other/internal/string] "颜色选择设置"
+- src/components/common/MaskEditor/managers/UIManager.ts:104:25 [other/internal/string] "选择透明度"
+- src/components/common/MaskEditor/managers/UIManager.ts:105:20 [other/internal/string] "实时预览"
+- src/components/common/MaskEditor/managers/UIManager.ts:106:26 [other/internal/string] "应用到整张图片"
+- src/components/common/MaskEditor/managers/UIManager.ts:107:15 [other/internal/string] "方法"
+- src/components/common/MaskEditor/managers/UIManager.ts:108:19 [other/internal/string] "在遮罩处停止"
+- src/components/common/MaskEditor/managers/UIManager.ts:109:22 [other/internal/string] "遮罩容差"
+- src/components/common/MaskEditor/managers/UIManager.ts:110:15 [other/internal/string] "图层"
+- src/components/common/MaskEditor/managers/UIManager.ts:111:20 [other/internal/string] "遮罩透明度"
+- src/components/common/MaskEditor/managers/UIManager.ts:112:28 [other/internal/string] "遮罩混合选项"
+- src/components/common/MaskEditor/managers/UIManager.ts:621:53 [other/internal/string] "剪裁设置"
+- src/components/common/MaskEditor/managers/UIManager.ts:634:45 [other/internal/string] "固定比例"
+- src/components/common/MaskEditor/managers/UIManager.ts:688:42 [other/internal/string] "自由矩形"
+- src/components/common/MaskEditor/managers/UIManager.ts:689:44 [other/internal/string] "固定比例"
+- src/components/common/MaskEditor/managers/UIManager.ts:710:31 [other/internal/string] "应用剪裁"
+

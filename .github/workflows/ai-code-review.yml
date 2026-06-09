@@ -1,0 +1,143 @@
+# BizyHome AI Code Review
+# GitHub Actions 工作流
+
+name: 🤖 AI Code Review
+
+on:
+  pull_request:
+    # 明确指定支持的目标分支
+    branches:
+      - main
+      - dev
+      - dev_ai_code_review
+      - 'feature/**'
+    types: [opened, reopened, ready_for_review, synchronize]
+  pull_request_target:
+    # 用于 fork 的 PR，可以访问 secrets
+    branches:
+      - main
+      - dev
+      - dev_ai_code_review
+      - 'feature/**'
+    types: [opened, reopened, ready_for_review, synchronize]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+
+jobs:
+  pr_agent_review:
+    if: |
+      (github.event_name == 'pull_request' &&
+       github.event.pull_request.head.repo.fork == false) ||
+      (github.event_name == 'pull_request_target' &&
+       github.event.pull_request.head.repo.fork == true) ||
+      (github.event_name == 'issue_comment' &&
+       github.event.issue.pull_request &&
+       (contains(github.event.comment.body, '/review') ||
+        contains(github.event.comment.body, '/describe') ||
+        contains(github.event.comment.body, '/improve') ||
+        contains(github.event.comment.body, '/ask')))
+
+    runs-on: ubuntu-latest
+    name: Qodo PR Agent
+
+    steps:
+      - name: 🔍 调试信息
+        run: |
+          echo "================================"
+          echo "📋 GitHub Actions 调试信息"
+          echo "================================"
+          echo ""
+          echo "📌 触发事件: ${{ github.event_name }}"
+          echo "🌿 目标分支: ${{ github.base_ref }}"
+          echo "🔀 源分支: ${{ github.head_ref }}"
+          echo "📄 PR 编号: ${{ github.event.pull_request.number }}"
+          echo ""
+          echo "🤖 AI 配置:"
+          echo "  - API Base: https://dashscope.aliyuncs.com/compatible-mode/v1"
+          echo "  - Model: openai/qwen-plus"
+          echo "  - 语言: zh-CN"
+          echo ""
+          echo "================================"
+
+      - name: 🚀 AI 代码审查
+        id: pr_agent
+        uses: Codium-ai/pr-agent@v0.24  # 锁定稳定版本
+        env:
+          # 通义千问配置
+          OPENAI_KEY: ${{ secrets.QWEN_API_KEY }}
+          OPENAI_API_BASE: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+          OPENAI__KEY: ${{ secrets.QWEN_API_KEY }}
+          OPENAI__API_BASE: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+          # Qodo PR-Agent 环境变量格式 (大写 + 下划线)
+          MODEL: "openai/qwen-plus"
+          CONFIG_CUSTOM_MODEL_MAX_TOKENS: "32000"
+          CONFIG_MAX_MODEL_TOKENS: "32000"
+          CONFIG_FALLBACK_MODELS: '["openai/qwen-plus"]'
+          CONFIG_AI_TIMEOUT: "180"
+          PR_REVIEWER_INLINE_COMMENTS: "true"
+
+          # 调试模式
+          LOG_LEVEL: "DEBUG"
+
+          # GitHub Token
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+          # 使用项目配置文件 (让 .pr_agent.toml 处理其他配置)
+          CONFIG_FILE_PATH: ".pr_agent.toml"
+
+      - name: ✅ 完成
+        if: success()
+        run: |
+          echo "================================"
+          echo "✅ AI Code Review 完成"
+          echo "================================"
+          echo ""
+          echo "📝 可用命令："
+          echo "  • /review - 重新审查代码"
+          echo "  • /describe - 生成 PR 描述"
+          echo "  • /improve - 获取改进建议"
+          echo "  • /ask [问题] - 提问代码相关问题"
+          echo ""
+          echo "💡 提示: 在 PR 评论中输入上述命令即可使用"
+          echo "================================"
+
+      - name: ⚠️ 失败诊断
+        if: failure()
+        run: |
+          echo "================================"
+          echo "⚠️ AI Code Review 执行失败"
+          echo "================================"
+          echo ""
+          echo "🔍 可能的原因:"
+          echo ""
+          echo "1️⃣  API Key 问题"
+          echo "   → 检查 GitHub Secret: QWEN_API_KEY"
+          echo "   → 访问: https://github.com/siliconflow/BizyHome/settings/secrets/actions"
+          echo "   → 验证 API Key: https://dashscope.console.aliyun.com/apiKey"
+          echo ""
+          echo "2️⃣  API 超时"
+          echo "   → PR 代码量过大,处理时间超过 180 秒"
+          echo "   → 建议: 拆分大 PR 为多个小 PR"
+          echo ""
+          echo "3️⃣  网络连接问题"
+          echo "   → GitHub Actions 无法访问阿里云 API"
+          echo "   → 检查阿里云服务状态"
+          echo ""
+          echo "4️⃣  配置问题"
+          echo "   → 检查 .pr_agent.toml 文件是否存在"
+          echo "   → 检查模型名称是否正确: qwen-plus"
+          echo ""
+          echo "5️⃣  PR Agent 版本问题"
+          echo "   → 当前版本: v0.24"
+          echo "   → 如果持续失败,可尝试更新版本"
+          echo ""
+          echo "📖 详细排查指南:"
+          echo "   → 查看 AI-CODE-REVIEW-TROUBLESHOOTING.md"
+          echo ""
+          echo "📋 请检查上面 '🚀 AI 代码审查' 步骤的详细日志"
+          echo "================================"

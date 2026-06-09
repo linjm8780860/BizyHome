@@ -1,0 +1,22 @@
+ <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    className="animate-spin"
+                  >
+                    <g clipPath="url(#clip0_9878_42072)">
+                      <path
+                        d="M8.00065 1.33301V3.99967M8.00065 11.9997V14.6663M3.28732 3.28634L5.17398 5.17301M10.8273 10.8263L12.714 12.713M1.33398 7.99967H4.00065M12.0007 7.99967H14.6673M3.28732 12.713L5.17398 10.8263M10.8273 5.17301L12.714 3.28634"
+                        stroke="#02F7F7"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_9878_42072">
+                        <rect width="16" height="16" fill="white" />
+                      </clipPath>
+                    </defs>
+                  </svg>

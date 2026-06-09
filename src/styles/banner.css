@@ -1,0 +1,44 @@
+/* Banner专用媒体查询样式 */
+.banner-responsive {
+  position: absolute;
+  right: 0;
+  width: 500px;
+  height: 4rem;
+  transform-origin: right;
+}
+
+/* 小屏幕隐藏 */
+@media (max-width: 767px) {
+  .banner-responsive {
+    display: none;
+  }
+}
+
+/* 中等屏幕显示并缩放50% */
+@media (min-width: 768px) {
+  .banner-responsive {
+    display: block;
+    transform: scale(0.5);
+  }
+}
+
+/* 大屏幕缩放50% */
+@media (min-width: 1024px) {
+  .banner-responsive {
+    transform: scale(0.5);
+  }
+}
+
+/* 超大屏幕缩放75% */
+@media (min-width: 1280px) {
+  .banner-responsive {
+    transform: scale(0.75);
+  }
+}
+
+/* 2xl屏幕原始大小 - 使用1600px断点 */
+@media (min-width: 1600px) {
+  .banner-responsive {
+    transform: scale(1);
+  }
+}

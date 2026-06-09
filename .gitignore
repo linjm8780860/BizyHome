@@ -1,0 +1,52 @@
+node_modules
+./node_modules
+./dist
+.next/
+dist
+dist.zip
+.DS_Store
+next-env.d.ts
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/build/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+next-env.d.ts
+### Claude Cache ###
+CLAUDE.md
+# PWA
+public/sw.js
+public/workbox-*.js
+tsconfig.tsbuildinfo
+pnpm-lock.yaml
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+/e2e/fixtures/auth.storageState.json
